@@ -11,11 +11,7 @@ app.get('/', (req, res) => {
   res.send('Hello World!');
 });
 
-// POST /users
 
-// POST /blogs
-
-// GET /blogs → populate author
 
 app.post("/users" , async (req,res)=>{
  try {
