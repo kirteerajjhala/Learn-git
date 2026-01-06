@@ -17,7 +17,7 @@ app.post("/users" , async (req,res)=>{
  try {
     let UserData = await UserModel.create({
         name : "Kirteeraj",
-        email : "jhala@gmail.com"
+        email : "kirteeraj@gmail.com"
     })
 
   return  res.json({
